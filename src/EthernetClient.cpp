@@ -69,6 +69,16 @@ int EthernetClient::connect(IPAddress ip, uint16_t port)
 	return 0;
 }
 
+int EthernetClient::connect(const char *host, uint16_t port, int32_t timeout) {
+  (void)timeout;
+  return connect(host, port);
+}
+
+int EthernetClient::connect(IPAddress ip, uint16_t port, int32_t timeout) {
+  (void)timeout;
+  return connect(ip, port);
+}
+
 int EthernetClient::availableForWrite(void)
 {
 	if (_sockindex >= MAX_SOCK_NUM) return 0;

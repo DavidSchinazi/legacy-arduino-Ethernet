@@ -220,6 +220,8 @@ public:
 	uint8_t status();
 	virtual int connect(IPAddress ip, uint16_t port);
 	virtual int connect(const char *host, uint16_t port);
+	virtual int connect(IPAddress ip, uint16_t port, int32_t timeout);
+	virtual int connect(const char *host, uint16_t port, int32_t timeout);
 	virtual int availableForWrite(void);
 	virtual size_t write(uint8_t);
 	virtual size_t write(const uint8_t *buf, size_t size);
